@@ -12,3 +12,13 @@ filename format
 Please name the files like this
 
 datafruits-artistname-DDMMYYY.mp3
+
+Album art
+----------
+
+
+Upload to Streampusher
+-----------------------
+
+Upload to Soundcloud
+------------------------
