@@ -36,6 +36,7 @@ deploy@streampusher:~/datafruits$ sox datafruits-LIVE\ --\ creshord\ -\ 09-06-20
 
 ## Lame settings
 
+If you were working with a .wav file for whatever reason, encode back to an mp3 before uploading to Streampusher. Use these lame settings.
 I use the `fast standard` preset. I think its a good compromise on quality vs. file size.
 ```
 lame --preset fast standard datafruits-blah-09202018.wav
