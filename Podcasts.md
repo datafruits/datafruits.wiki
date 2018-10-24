@@ -1,5 +1,7 @@
 # 1. Find the file in the dumps folder
 
+Its possible the date may be off by 1 due to timezone differences.
+
 # 2. Edit the files if necessary
 
 Trim start/end for silence. You can use the command line program `sox` to do this.
