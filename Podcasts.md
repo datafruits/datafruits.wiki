@@ -1,10 +1,24 @@
-# 1. Scp the files from the server to your hard drive
-
-*ask tony for how to do this*
+# 1. Find the file in the dumps folder
 
 # 2. Edit the files if necessary
 
-Trim start/end for silence.
+Trim start/end for silence. You can use the command line program `sox` to do this.
+```
+sox infile.mp3 outfile.mp3 silence 1 0.75 0.1% 1 0.75 0.1% : newfile : restart
+```
+
+Here is a small script I wrote to do this quicker.
+```
+#!/bin/bash     
+# usage: trim_silence.sh datafruits-live-alptrack-0720818.mp3                                                                                                                                                           
+filename=$(basename -- "$1")                                                                                                                                               
+extension="${filename##*.}"                                                                                                                                                
+filename="${filename%.*}"                                                                                                                                                  
+# echo $filename                                                                                                                                                           
+output_filename="${filename}_trimmed.${extension}"                                                                                                                         
+# echo $output_filename                                                                                                                                                    
+sox $1 $output_filename silence 1 0.75 0.1% 1 0.75 0.1% : newfile : restart                                                                                                
+```
 
 Combine the files into one if there were any dropouts/disconnects. You can use `sox` to do this. e.g.:
 ```
@@ -30,16 +44,6 @@ deploy@streampusher:~/datafruits$ ls -lha datafruits-LIVE\ --\ creshord\ -\ 09-0
 -rw-r--r-- 1 deploy deploy 3.3M Sep  6 19:59 datafruits-LIVE -- creshord - 09-06-2018, 23:56:22.mp3
 deploy@streampusher:~/datafruits$ sox datafruits-LIVE\ --\ creshord\ -\ 09-06-2018\,\ 2* ../datafruits-creshord-09062018.mp3
 
-```
-
-3. Save the file
-
-## Lame settings
-
-If you were working with a .wav file for whatever reason, encode back to an mp3 before uploading to Streampusher. Use these lame settings.
-I use the `fast standard` preset. I think its a good compromise on quality vs. file size.
-```
-lame --preset fast standard datafruits-blah-09202018.wav
 ```
 
 ## File naming
