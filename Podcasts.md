@@ -1,8 +1,12 @@
-# 1. Find the file in the dumps folder
+# datafruits podcasts guide 
+## 1. Find the file in the dumps folder
 
-Its possible the date may be off by 1 due to timezone differences.
+Its possible the date may be off by 1 due to timezone differences. There 🍏 are 🍊 many 🍍 fruits 🍓 in 🍐 the 🍌 `datafruits_dumps` 🍉 dorpbox 🍇 directory 🍋 If you can't find it, leave a comment on the `datafruits_podcasts` trello board 🏢 
 
-# 2. Edit the files if necessary
+## 2. Edit the files if necessary
+### Installations
+* [Windows install guide for `sox` 🧦](https://github.com/JoFrhwld/FAVE/wiki/Sox-on-Windows)
+* [Windows libmp3](https://stackoverflow.com/questions/3537155/sox-fail-util-unable-to-load-mad-decoder-library-libmad-function-mad-stream#23939403)
 
 Trim start/end for silence. You can use the command line program `sox` to do this.
 ```
@@ -48,17 +52,24 @@ deploy@streampusher:~/datafruits$ sox datafruits-LIVE\ --\ creshord\ -\ 09-06-20
 
 ```
 
-## File naming
+# File naming
 
 Name files like this:
 
+```
 datafruits-artistname-MMDDYYYY
+````
 
 Eg:
 
-Datafruits-fengirskey-2018
+```
+datafruits-fengirskey-11242018
+```
 
-# 3. Upload to Streampusher
+## 3. Upload to Streampusher
+Uploads to [streampusher](https://streampusher.com/) can be made by clicking on the `Media` button. Then click on the `+ Add` button.
+
+
 
 ## Metadata
 
@@ -88,9 +99,8 @@ This will ensure it shows up at [datafruits.fm/podcasts](datafruits.fm/podcasts)
 
 Once the tags, artwork and metadata are saved, click the mixcloud upload button to export to mixcloud. Be sure the tags are saved first, because this will be exported to mixcloud as well.
 
-# 4. Upload to soundcloud
+## 4. Upload to soundcloud
 
-This has to be done manually unfortunately. Follow the artwork/tagging guidelines as above.
+This has to be done manually unfortunately. Follow the artwork/tagging guidelines as above. ☁️ 
 
 If this podcast is part of a series (good morning datafruits, terrible tuesdays etc) add it to the appropriate playlist.
-
