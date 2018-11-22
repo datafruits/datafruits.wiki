@@ -101,6 +101,5 @@ Once the tags, artwork and metadata are saved, click the mixcloud upload button 
 
 ## 4. Upload to soundcloud
 
-This has to be done manually unfortunately. Follow the artwork/tagging guidelines as above. ☁️ 
-
+Same as mixcloud, you can use the button to export to soundcloud.
 If this podcast is part of a series (good morning datafruits, terrible tuesdays etc) add it to the appropriate playlist.
