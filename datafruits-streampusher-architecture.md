@@ -1,0 +1,1 @@
+![](https://github.com/datafruits/datafruits/raw/main/docs/architecture.png)
